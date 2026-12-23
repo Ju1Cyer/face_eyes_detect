@@ -33,3 +33,7 @@ Desktop.ini
 # Logs & Temp
 *.log
 *.tmp
+
+# Models & Captures
+models/*.task
+captures/
